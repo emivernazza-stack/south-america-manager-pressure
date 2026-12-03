@@ -1,0 +1,44 @@
+{
+  "ligas": [
+    {
+      "pais": "Argentina",
+      "competicion": "Liga Profesional",
+      "division": 1
+    },
+    {
+      "pais": "Argentina",
+      "competicion": "Primera Nacional",
+      "division": 2
+    },
+    {
+      "pais": "Brasil",
+      "competicion": "Serie A",
+      "division": 1
+    },
+    {
+      "pais": "Uruguay",
+      "competicion": "Primera Division",
+      "division": 1
+    },
+    {
+      "pais": "Paraguay",
+      "competicion": "Division Profesional",
+      "division": 1
+    },
+    {
+      "pais": "Chile",
+      "competicion": "Primera Division",
+      "division": 1
+    },
+    {
+      "pais": "Colombia",
+      "competicion": "Primera A",
+      "division": 1
+    },
+    {
+      "pais": "Ecuador",
+      "competicion": "Liga Pro",
+      "division": 1
+    }
+  ]
+}
